@@ -1,0 +1,59 @@
+{
+  "_comment": [
+    "SoloChef ingredient master (IDEA.md section 4).",
+    "name/note are localised maps; English ('en') is the only required locale.",
+    "aisle drives the shopping-list grouping order defined in Aisle.java (section 7 step 5).",
+    "packages/priceEur are the France layer (section 2): price and availability only, never names.",
+    "Prices are approximate 2026 supermarket prices and are labelled as such in the UI."
+  ],
+  "ingredients": [
+    { "id": "garlic",              "name": { "en": "Garlic" },                     "aisle": "produce",     "pantryStaple": true,  "packages": [ { "size": 3,    "unit": "unit", "priceEur": 0.99, "store": "Lidl" } ],      "note": { "en": "One head is roughly 10 cloves." } },
+    { "id": "onion",               "name": { "en": "Onion" },                      "aisle": "produce",     "pantryStaple": true,  "packages": [ { "size": 1000, "unit": "g",    "priceEur": 1.49, "store": "Lidl" } ],      "note": { "en": "A medium onion is about 150 g." } },
+    { "id": "spring-onion",        "name": { "en": "Spring onion" },               "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 100,  "unit": "g",    "priceEur": 1.19, "store": "Carrefour" } ] },
+    { "id": "tomato",              "name": { "en": "Tomato" },                     "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 1000, "unit": "g",    "priceEur": 2.49, "store": "Lidl" } ],      "note": { "en": "A medium tomato is about 120 g." } },
+    { "id": "potato",              "name": { "en": "Potato" },                     "aisle": "produce",     "pantryStaple": true,  "packages": [ { "size": 2500, "unit": "g",    "priceEur": 2.99, "store": "Lidl" } ] },
+    { "id": "cucumber",            "name": { "en": "Cucumber" },                   "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 400,  "unit": "g",    "priceEur": 0.99, "store": "Lidl" } ] },
+    { "id": "green-pepper",        "name": { "en": "Green pepper" },               "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 150,  "unit": "g",    "priceEur": 0.85, "store": "Lidl" } ] },
+    { "id": "red-pepper",          "name": { "en": "Red pepper" },                 "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 150,  "unit": "g",    "priceEur": 0.95, "store": "Lidl" } ] },
+    { "id": "cabbage",             "name": { "en": "White cabbage" },              "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 1000, "unit": "g",    "priceEur": 1.35, "store": "Lidl" } ] },
+    { "id": "parsley",             "name": { "en": "Flat-leaf parsley" },          "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 30,   "unit": "g",    "priceEur": 0.99, "store": "Carrefour" } ], "note": { "en": "Fresh herb, and only one dish uses it. Easy to waste." } },
+    { "id": "banana",              "name": { "en": "Banana" },                     "aisle": "produce",     "pantryStaple": false, "packages": [ { "size": 5,    "unit": "unit", "priceEur": 1.39, "store": "Lidl" } ] },
+
+    { "id": "chorizo",             "name": { "en": "Cooking chorizo" },            "aisle": "butcher",     "pantryStaple": false, "packages": [ { "size": 200,  "unit": "g",    "priceEur": 2.79, "store": "Carrefour" } ] },
+    { "id": "chicken-thigh",       "name": { "en": "Chicken thigh (boneless)" },   "aisle": "butcher",     "pantryStaple": false, "packages": [ { "size": 500,  "unit": "g",    "priceEur": 4.49, "store": "Lidl" } ] },
+    { "id": "pork-loin",           "name": { "en": "Pork loin (thin cut)" },       "aisle": "butcher",     "pantryStaple": false, "packages": [ { "size": 400,  "unit": "g",    "priceEur": 3.99, "store": "Lidl" } ] },
+
+    { "id": "eggs",                "name": { "en": "Eggs" },                       "aisle": "dairy",       "pantryStaple": true,  "packages": [ { "size": 6,    "unit": "unit", "priceEur": 1.89, "store": "Lidl" } ] },
+    { "id": "butter",              "name": { "en": "Butter" },                     "aisle": "dairy",       "pantryStaple": true,  "packages": [ { "size": 250,  "unit": "g",    "priceEur": 2.35, "store": "Lidl" } ] },
+    { "id": "pecorino",            "name": { "en": "Pecorino romano" },            "aisle": "dairy",       "pantryStaple": false, "packages": [ { "size": 200,  "unit": "g",    "priceEur": 4.20, "store": "Carrefour" } ], "note": { "en": "Parmesan works if pecorino is hard to find." } },
+
+    { "id": "chickpeas-can",       "name": { "en": "Chickpeas (canned)" },         "aisle": "canned",      "pantryStaple": false, "packages": [ { "size": 400,  "unit": "g",    "priceEur": 0.85, "store": "Lidl" } ],      "note": { "en": "A 400 g can drains to about 240 g." } },
+    { "id": "lentils-can",         "name": { "en": "Lentils (canned)" },           "aisle": "canned",      "pantryStaple": false, "packages": [ { "size": 400,  "unit": "g",    "priceEur": 0.95, "store": "Lidl" } ],      "note": { "en": "A 400 g can drains to about 250 g." } },
+    { "id": "white-beans-can",     "name": { "en": "White beans (canned)" },       "aisle": "canned",      "pantryStaple": false, "packages": [ { "size": 400,  "unit": "g",    "priceEur": 0.89, "store": "Lidl" } ] },
+    { "id": "tomato-crushed-can",  "name": { "en": "Crushed tomatoes (canned)" },  "aisle": "canned",      "pantryStaple": true,  "packages": [ { "size": 400,  "unit": "g",    "priceEur": 0.75, "store": "Lidl" } ] },
+    { "id": "tuna-can",            "name": { "en": "Tuna in olive oil (canned)" }, "aisle": "canned",      "pantryStaple": true,  "packages": [ { "size": 80,   "unit": "g",    "priceEur": 1.15, "store": "Lidl" } ],      "note": { "en": "Drained weight of a 112 g tin is about 80 g." } },
+
+    { "id": "rice",                "name": { "en": "Long-grain rice" },            "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 1000, "unit": "g",    "priceEur": 1.65, "store": "Lidl" } ] },
+    { "id": "spaghetti",           "name": { "en": "Spaghetti" },                  "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 500,  "unit": "g",    "priceEur": 0.95, "store": "Lidl" } ] },
+    { "id": "olive-oil",           "name": { "en": "Olive oil" },                  "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 1000, "unit": "ml",   "priceEur": 7.90, "store": "Lidl" } ] },
+    { "id": "wine-vinegar",        "name": { "en": "White wine vinegar" },         "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 750,  "unit": "ml",   "priceEur": 0.89, "store": "Lidl" } ] },
+    { "id": "paprika",             "name": { "en": "Sweet smoked paprika" },       "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 75,   "unit": "g",    "priceEur": 1.45, "store": "Carrefour" } ] },
+    { "id": "cumin-ground",        "name": { "en": "Ground cumin" },               "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 40,   "unit": "g",    "priceEur": 1.25, "store": "Carrefour" } ] },
+    { "id": "black-pepper",        "name": { "en": "Black peppercorns" },          "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 50,   "unit": "g",    "priceEur": 1.75, "store": "Carrefour" } ] },
+    { "id": "chilli-flakes",       "name": { "en": "Chilli flakes" },              "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 35,   "unit": "g",    "priceEur": 1.35, "store": "Carrefour" } ], "note": { "en": "This is the heat. Leave it out, or serve it on the side." } },
+    { "id": "rosemary-dried",      "name": { "en": "Dried rosemary" },             "aisle": "dry-goods",   "pantryStaple": true,  "packages": [ { "size": 20,   "unit": "g",    "priceEur": 1.15, "store": "Carrefour" } ] },
+
+    { "id": "soy-sauce",           "name": { "en": "Soy sauce" },                  "aisle": "world-foods", "pantryStaple": true,  "packages": [ { "size": 250,  "unit": "ml",   "priceEur": 2.20, "store": "Carrefour" } ], "note": { "en": "Cheaper at an Asian grocer, and a bottle lasts months." } },
+    { "id": "mirin",               "name": { "en": "Mirin" },                      "aisle": "world-foods", "pantryStaple": true,  "packages": [ { "size": 250,  "unit": "ml",   "priceEur": 3.50, "store": "Carrefour" } ], "note": { "en": "Sweet rice wine. Dry sherry with a pinch of sugar stands in." } },
+    { "id": "sesame-oil",          "name": { "en": "Toasted sesame oil" },         "aisle": "world-foods", "pantryStaple": true,  "packages": [ { "size": 150,  "unit": "ml",   "priceEur": 3.20, "store": "Carrefour" } ], "note": { "en": "A finishing oil, not a frying oil." } },
+    { "id": "worcestershire",      "name": { "en": "Worcestershire sauce" },       "aisle": "world-foods", "pantryStaple": true,  "packages": [ { "size": 150,  "unit": "ml",   "priceEur": 2.45, "store": "Carrefour" } ], "note": { "en": "Stands in for yakisoba sauce when mixed with soy." } },
+    { "id": "noodles-wheat",       "name": { "en": "Wheat noodles" },              "aisle": "world-foods", "pantryStaple": false, "packages": [ { "size": 250,  "unit": "g",    "priceEur": 1.90, "store": "Carrefour" } ] },
+    { "id": "yakisoba-noodles",    "name": { "en": "Yakisoba noodles" },           "aisle": "world-foods", "pantryStaple": false, "packages": [ { "size": 300,  "unit": "g",    "priceEur": 2.60, "store": "Carrefour" } ], "note": { "en": "Any pre-cooked wheat noodle works." } },
+
+    { "id": "spinach-frozen",      "name": { "en": "Spinach (frozen)" },           "aisle": "frozen",      "pantryStaple": false, "packages": [ { "size": 1000, "unit": "g",    "priceEur": 1.99, "store": "Lidl" } ],      "note": { "en": "Frozen spinach keeps for months, so nothing is wasted." } },
+    { "id": "peas-frozen",         "name": { "en": "Peas (frozen)" },              "aisle": "frozen",      "pantryStaple": false, "packages": [ { "size": 1000, "unit": "g",    "priceEur": 1.79, "store": "Lidl" } ] },
+    { "id": "cod-frozen",          "name": { "en": "Cod loin (frozen)" },          "aisle": "frozen",      "pantryStaple": false, "packages": [ { "size": 400,  "unit": "g",    "priceEur": 5.49, "store": "Picard" } ],    "note": { "en": "Needs defrosting, so plan it the night before." } },
+
+    { "id": "bread-rustic",        "name": { "en": "Rustic bread" },               "aisle": "bakery",      "pantryStaple": false, "packages": [ { "size": 400,  "unit": "g",    "priceEur": 1.30, "store": "Lidl" } ] }
+  ]
+}

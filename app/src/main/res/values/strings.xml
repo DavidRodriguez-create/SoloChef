@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI strings only. Recipe and ingredient text is content, not interface, and lives localised
+  inside recipes.json / ingredients.json (IDEA.md section 2).
+
+  Adding Spanish in v0.4 means values-es/strings.xml here, plus "es" keys in the JSON there.
+-->
+<resources>
+    <string name="app_name">SoloChef</string>
+
+    <!-- Tabs: the three steps of the v0.1 flow. -->
+    <string name="tab_browse">Browse</string>
+    <string name="tab_week">This week</string>
+    <string name="tab_shopping">Shopping list</string>
+
+    <!-- Aisles, in the order you walk a supermarket (IDEA.md section 7, step 5). -->
+    <string name="aisle_produce">Produce</string>
+    <string name="aisle_butcher">Butcher</string>
+    <string name="aisle_fish">Fish</string>
+    <string name="aisle_dairy">Dairy and eggs</string>
+    <string name="aisle_canned">Canned</string>
+    <string name="aisle_dry_goods">Dry goods</string>
+    <string name="aisle_world_foods">World foods</string>
+    <string name="aisle_frozen">Frozen</string>
+    <string name="aisle_bakery">Bakery</string>
+    <string name="aisle_other">Other</string>
+
+    <!-- Active minutes and approximate cost per serving. -->
+    <string name="recipe_meta">%1$d min · about €%2$s a serving</string>
+
+    <string name="heat_mild">mild</string>
+    <string name="heat_medium">medium</string>
+    <string name="heat_hot">hot</string>
+    <string name="heat_adjustable">· can be made mild</string>
+
+    <string name="browse_empty">Loading the recipes…</string>
+    <string name="browse_added">Added %1$s to the week</string>
+    <string name="browse_add">Add</string>
+
+    <string name="week_empty">Nothing planned yet.\n\nPick a few dishes on the Browse tab and they will show up here.</string>
+    <string name="week_minutes">%1$d min active</string>
+    <string name="week_removed">Removed %1$s</string>
+    <string name="week_clear">Clear the week</string>
+    <string name="week_clear_title">Clear the week?</string>
+    <string name="week_clear_message">This removes every dish and unticks the shopping list. It cannot be undone.</string>
+    <string name="week_clear_confirm">Clear</string>
+    <string name="week_fewer">One fewer serving</string>
+    <string name="week_more">One more serving</string>
+    <string name="week_remove">Remove this dish</string>
+
+    <plurals name="week_summary">
+        <item quantity="one">%1$d dish · %2$d portions</item>
+        <item quantity="other">%1$d dishes · %2$d portions</item>
+    </plurals>
+
+    <string name="shopping_empty">Nothing to buy yet.\n\nAdd dishes to the week and the list builds itself.</string>
+    <string name="shopping_share">Share the list</string>
+    <string name="shopping_share_title">SoloChef shopping list</string>
+
+    <plurals name="shopping_summary">
+        <item quantity="one">%1$d item across %2$d aisles</item>
+        <item quantity="other">%1$d items across %2$d aisles</item>
+    </plurals>
+
+    <string name="sheet_ingredients">Ingredients, per person</string>
+    <string name="sheet_steps">Method</string>
+</resources>

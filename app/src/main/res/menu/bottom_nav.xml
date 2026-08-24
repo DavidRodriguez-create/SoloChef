@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tab_browse"
+        android:icon="@drawable/ic_browse"
+        android:title="@string/tab_browse" />
+    <item
+        android:id="@+id/tab_week"
+        android:icon="@drawable/ic_week"
+        android:title="@string/tab_week" />
+    <item
+        android:id="@+id/tab_shopping"
+        android:icon="@drawable/ic_shopping"
+        android:title="@string/tab_shopping" />
+</menu>

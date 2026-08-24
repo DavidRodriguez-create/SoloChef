@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_small">4dp</dimen>
+    <dimen name="space">8dp</dimen>
+    <dimen name="space_medium">12dp</dimen>
+    <dimen name="space_large">16dp</dimen>
+    <!-- Bottom padding on every list, so the last row clears the navigation bar. -->
+    <dimen name="list_bottom_padding">88dp</dimen>
+</resources>

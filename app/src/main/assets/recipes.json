@@ -1,0 +1,463 @@
+{
+  "_comment": [
+    "SoloChef recipe seed set (IDEA.md section 9). v0.1 ships 15 of the ~40.",
+    "Every quantity is FOR ONE PERSON. Scaling to N happens at runtime (section 5).",
+    "Entry rules every recipe here passes: 20 min active or less, 3 EUR/serving or less,",
+    "8 ingredients or less, no obscure equipment, honest about leftovers.",
+    "name/steps/notes are localised maps; English is the only required locale.",
+    "scaling is one of: linear | sublinear | fixed.",
+    "heat is 0-3. heatAdjustable means the chilli goes in at the end or on the side."
+  ],
+  "recipes": [
+    {
+      "id": "chickpeas-spinach",
+      "name": { "en": "Chickpeas with spinach and cumin" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 12,
+      "totalMinutes": 12,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.2,
+      "batchFriendly": true,
+      "keepsDays": 3,
+      "tags": ["legume", "one-pan", "vegetarian", "hearty"],
+      "ingredients": [
+        { "item": "chickpeas-can",  "qty": 200, "unit": "g",     "scaling": "linear" },
+        { "item": "spinach-frozen", "qty": 150, "unit": "g",     "scaling": "linear" },
+        { "item": "garlic",         "qty": 2,   "unit": "clove", "scaling": "sublinear" },
+        { "item": "paprika",        "qty": 1,   "unit": "tsp",   "scaling": "fixed" },
+        { "item": "cumin-ground",   "qty": 0.5, "unit": "tsp",   "scaling": "fixed" },
+        { "item": "olive-oil",      "qty": 15,  "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Warm the olive oil in a wide pan and fry the sliced garlic until it just turns gold.",
+        "Off the heat, stir in the paprika and cumin so they bloom without burning.",
+        "Add the frozen spinach and a splash of water, cover, and cook 4 minutes until thawed.",
+        "Tip in the drained chickpeas, season, and simmer 4 minutes until it thickens."
+      ] },
+      "leftoverNote": { "en": "Frozen spinach keeps for months, and this reheats better on day two." }
+    },
+    {
+      "id": "chickpea-tuna-salad",
+      "name": { "en": "Chickpea, tuna and onion salad" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 5,
+      "totalMinutes": 5,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.6,
+      "batchFriendly": false,
+      "keepsDays": 2,
+      "tags": ["legume", "no-cook", "cold", "quick"],
+      "ingredients": [
+        { "item": "chickpeas-can", "qty": 200, "unit": "g",  "scaling": "linear" },
+        { "item": "tuna-can",      "qty": 80,  "unit": "g",  "scaling": "linear" },
+        { "item": "onion",         "qty": 60,  "unit": "g",  "scaling": "sublinear" },
+        { "item": "parsley",       "qty": 5,   "unit": "g",  "scaling": "fixed" },
+        { "item": "olive-oil",     "qty": 15,  "unit": "ml", "scaling": "fixed" },
+        { "item": "wine-vinegar",  "qty": 10,  "unit": "ml", "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Rinse and drain the chickpeas well, then tip them into a bowl.",
+        "Soak the finely diced onion in cold water for 2 minutes to take the bite off, then drain.",
+        "Fold in the tuna with its oil, the onion and the chopped parsley.",
+        "Dress with olive oil, vinegar and salt. Better after 10 minutes in the fridge."
+      ] },
+      "leftoverNote": { "en": "Keeps two days, but the onion gets stronger. Not a batch dish." }
+    },
+    {
+      "id": "lentils-chorizo",
+      "name": { "en": "Lentils with chorizo and paprika" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 12,
+      "totalMinutes": 12,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.7,
+      "batchFriendly": true,
+      "keepsDays": 3,
+      "tags": ["legume", "one-pan", "hearty"],
+      "ingredients": [
+        { "item": "lentils-can", "qty": 250, "unit": "g",     "scaling": "linear" },
+        { "item": "chorizo",     "qty": 60,  "unit": "g",     "scaling": "linear" },
+        { "item": "onion",       "qty": 60,  "unit": "g",     "scaling": "sublinear" },
+        { "item": "garlic",      "qty": 1,   "unit": "clove", "scaling": "sublinear" },
+        { "item": "paprika",     "qty": 1,   "unit": "tsp",   "scaling": "fixed" },
+        { "item": "olive-oil",   "qty": 15,  "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Render the sliced chorizo in the oil over medium heat until the fat runs red.",
+        "Add the diced onion and garlic and soften for 5 minutes.",
+        "Off the heat, stir in the paprika, then add the drained lentils and a little water.",
+        "Simmer 4 minutes. Season carefully, since the chorizo is already salty."
+      ] },
+      "leftoverNote": { "en": "Genuinely better the next day. Worth cooking double." }
+    },
+    {
+      "id": "white-beans-tomato",
+      "name": { "en": "White beans with tomato and rosemary" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 10,
+      "totalMinutes": 10,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.0,
+      "batchFriendly": true,
+      "keepsDays": 3,
+      "tags": ["legume", "one-pan", "vegetarian", "cheap"],
+      "ingredients": [
+        { "item": "white-beans-can",    "qty": 250, "unit": "g",     "scaling": "linear" },
+        { "item": "tomato-crushed-can", "qty": 150, "unit": "g",     "scaling": "linear" },
+        { "item": "garlic",             "qty": 2,   "unit": "clove", "scaling": "sublinear" },
+        { "item": "rosemary-dried",     "qty": 1,   "unit": "tsp",   "scaling": "fixed" },
+        { "item": "olive-oil",          "qty": 15,  "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Fry the sliced garlic gently in the oil with the rosemary for 2 minutes.",
+        "Add the crushed tomato and cook it down for 5 minutes until it loses its raw edge.",
+        "Stir in the drained beans and warm through for 3 minutes.",
+        "Season, and finish with a hard glug of raw olive oil."
+      ] },
+      "leftoverNote": { "en": "Thickens in the fridge. Loosen with a spoon of water when reheating." }
+    },
+    {
+      "id": "omelette-pan-tomate",
+      "name": { "en": "Plain omelette with pan con tomate" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 8,
+      "totalMinutes": 8,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.3,
+      "batchFriendly": false,
+      "keepsDays": 0,
+      "tags": ["egg", "quick", "vegetarian"],
+      "ingredients": [
+        { "item": "eggs",         "qty": 3,  "unit": "unit",  "scaling": "linear" },
+        { "item": "bread-rustic", "qty": 80, "unit": "g",     "scaling": "linear" },
+        { "item": "tomato",       "qty": 120,"unit": "g",     "scaling": "linear" },
+        { "item": "garlic",       "qty": 1,  "unit": "clove", "scaling": "sublinear" },
+        { "item": "olive-oil",    "qty": 15, "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Toast the bread, rub it with the cut garlic clove, then with the cut tomato.",
+        "Salt the bread and pour olive oil over it. Set it aside.",
+        "Beat the eggs with salt. Pour into a hot, oiled pan.",
+        "Drag the setting edges to the middle, fold while the centre is still soft, and serve."
+      ] },
+      "leftoverNote": { "en": "Eat immediately. Omelette does not keep." }
+    },
+    {
+      "id": "huevos-rotos",
+      "name": { "en": "Huevos rotos with chorizo and potato" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 15,
+      "totalMinutes": 20,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.9,
+      "batchFriendly": false,
+      "keepsDays": 0,
+      "tags": ["egg", "one-pan", "hearty"],
+      "ingredients": [
+        { "item": "potato",    "qty": 250, "unit": "g",    "scaling": "linear" },
+        { "item": "eggs",      "qty": 2,   "unit": "unit", "scaling": "linear" },
+        { "item": "chorizo",   "qty": 50,  "unit": "g",    "scaling": "linear" },
+        { "item": "olive-oil", "qty": 30,  "unit": "ml",   "scaling": "fixed" },
+        { "item": "paprika",   "qty": 0.5, "unit": "tsp",  "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Cut the potatoes into thin wedges and fry them in plenty of oil until soft and gold.",
+        "Add the sliced chorizo for the last 2 minutes so its fat coats the potatoes.",
+        "Lift onto a plate, dust with paprika and salt.",
+        "Fry the eggs hard in the same pan, lay them on top, and break the yolks over everything."
+      ] },
+      "leftoverNote": { "en": "Not a leftovers dish. The point is the running yolk." }
+    },
+    {
+      "id": "cod-ajada",
+      "name": { "en": "Cod with Galician ajada" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 12,
+      "totalMinutes": 25,
+      "prepAheadMinutes": 480,
+      "prepAheadNote": { "en": "Take the cod out of the freezer the night before." },
+      "costEurPerServing": 2.9,
+      "batchFriendly": false,
+      "keepsDays": 1,
+      "tags": ["fish", "one-pan"],
+      "ingredients": [
+        { "item": "cod-frozen",   "qty": 150, "unit": "g",     "scaling": "linear" },
+        { "item": "potato",       "qty": 200, "unit": "g",     "scaling": "linear" },
+        { "item": "garlic",       "qty": 3,   "unit": "clove", "scaling": "sublinear" },
+        { "item": "paprika",      "qty": 1,   "unit": "tsp",   "scaling": "fixed" },
+        { "item": "wine-vinegar", "qty": 10,  "unit": "ml",    "scaling": "fixed" },
+        { "item": "olive-oil",    "qty": 30,  "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Boil the potatoes, sliced thick, in salted water for 12 minutes.",
+        "Lay the cod on top for the last 5 minutes so it poaches in the steam.",
+        "Meanwhile fry the sliced garlic in the oil until gold, then pull the pan off the heat.",
+        "Stir the paprika and vinegar into the warm oil, and pour the ajada over the fish."
+      ] },
+      "leftoverNote": { "en": "Best hot. If you must keep it, keep the ajada separate." }
+    },
+    {
+      "id": "arroz-a-la-cubana",
+      "name": { "en": "Arroz a la cubana" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 15,
+      "totalMinutes": 20,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.1,
+      "batchFriendly": false,
+      "keepsDays": 1,
+      "tags": ["rice", "egg", "cheap"],
+      "ingredients": [
+        { "item": "rice",               "qty": 90,  "unit": "g",     "scaling": "linear" },
+        { "item": "eggs",               "qty": 2,   "unit": "unit",  "scaling": "linear" },
+        { "item": "tomato-crushed-can", "qty": 120, "unit": "g",     "scaling": "linear" },
+        { "item": "banana",             "qty": 1,   "unit": "unit",  "scaling": "linear" },
+        { "item": "garlic",             "qty": 1,   "unit": "clove", "scaling": "sublinear" },
+        { "item": "olive-oil",          "qty": 20,  "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Boil the rice in salted water, drain, and keep it warm.",
+        "Fry the garlic, add the crushed tomato and reduce it for 8 minutes with salt and a pinch of sugar.",
+        "Fry the banana, halved lengthways, until it caramelises on both sides.",
+        "Fry the eggs, then plate rice, sauce, banana and egg side by side rather than mixed."
+      ] },
+      "leftoverNote": { "en": "The sauce keeps three days on its own. Cook the rest fresh." }
+    },
+    {
+      "id": "gazpacho",
+      "name": { "en": "Gazpacho from the blender" },
+      "cuisine": "spanish",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 8,
+      "totalMinutes": 8,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.4,
+      "batchFriendly": true,
+      "keepsDays": 3,
+      "tags": ["no-cook", "cold", "vegetarian", "summer"],
+      "ingredients": [
+        { "item": "tomato",       "qty": 500, "unit": "g",     "scaling": "linear" },
+        { "item": "cucumber",     "qty": 100, "unit": "g",     "scaling": "linear" },
+        { "item": "green-pepper", "qty": 50,  "unit": "g",     "scaling": "linear" },
+        { "item": "bread-rustic", "qty": 30,  "unit": "g",     "scaling": "linear" },
+        { "item": "garlic",       "qty": 1,   "unit": "clove", "scaling": "sublinear" },
+        { "item": "olive-oil",    "qty": 30,  "unit": "ml",    "scaling": "fixed" },
+        { "item": "wine-vinegar", "qty": 15,  "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Soak the bread in a little water for 5 minutes.",
+        "Blend the tomato, cucumber, pepper, garlic and soaked bread until completely smooth.",
+        "With the blender running, pour in the oil so it emulsifies and turns pale.",
+        "Add the vinegar and salt, then chill. Taste again cold, as it will need more salt."
+      ] },
+      "leftoverNote": { "en": "Keeps three days and improves on day two. The best batch dish here." }
+    },
+    {
+      "id": "oyakodon",
+      "name": { "en": "Oyakodon, chicken and egg over rice" },
+      "cuisine": "japanese",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 15,
+      "totalMinutes": 20,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 2.3,
+      "batchFriendly": false,
+      "keepsDays": 1,
+      "tags": ["rice", "egg", "chicken", "one-pan"],
+      "ingredients": [
+        { "item": "chicken-thigh", "qty": 120, "unit": "g",    "scaling": "linear" },
+        { "item": "eggs",          "qty": 2,   "unit": "unit", "scaling": "linear" },
+        { "item": "onion",         "qty": 60,  "unit": "g",    "scaling": "sublinear" },
+        { "item": "rice",          "qty": 90,  "unit": "g",    "scaling": "linear" },
+        { "item": "soy-sauce",     "qty": 30,  "unit": "ml",   "scaling": "fixed" },
+        { "item": "mirin",         "qty": 20,  "unit": "ml",   "scaling": "fixed" },
+        { "item": "spring-onion",  "qty": 10,  "unit": "g",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Start the rice first, since everything else takes 8 minutes.",
+        "Simmer the sliced onion in the soy, mirin and a splash of water in a small pan.",
+        "Add the bite-sized chicken and cook 6 minutes until just done.",
+        "Pour over loosely beaten egg, cover, and kill the heat while the egg is still soft. Serve over rice with spring onion."
+      ] },
+      "leftoverNote": { "en": "The egg goes rubbery reheated. Cook it to order." }
+    },
+    {
+      "id": "yakisoba",
+      "name": { "en": "Yakisoba with cabbage and pork" },
+      "cuisine": "japanese",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 15,
+      "totalMinutes": 15,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 2.4,
+      "batchFriendly": false,
+      "keepsDays": 1,
+      "tags": ["noodles", "pork", "one-pan"],
+      "ingredients": [
+        { "item": "yakisoba-noodles", "qty": 150, "unit": "g",  "scaling": "linear" },
+        { "item": "pork-loin",        "qty": 100, "unit": "g",  "scaling": "linear" },
+        { "item": "cabbage",          "qty": 120, "unit": "g",  "scaling": "linear" },
+        { "item": "onion",            "qty": 60,  "unit": "g",  "scaling": "sublinear" },
+        { "item": "soy-sauce",        "qty": 20,  "unit": "ml", "scaling": "fixed" },
+        { "item": "worcestershire",   "qty": 15,  "unit": "ml", "scaling": "fixed" },
+        { "item": "sesame-oil",       "qty": 10,  "unit": "ml", "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Get the pan properly hot. This dish is ruined by a lukewarm pan.",
+        "Sear the thinly sliced pork for 2 minutes, then add the onion and cabbage.",
+        "Add the loosened noodles with a splash of water and toss for 2 minutes.",
+        "Pour in the soy and Worcestershire, toss until glossy, and finish with sesame oil."
+      ] },
+      "leftoverNote": { "en": "Edible cold the next day, but the cabbage goes limp." }
+    },
+    {
+      "id": "egg-fried-rice",
+      "name": { "en": "Egg fried rice with whatever is left" },
+      "cuisine": "chinese",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 10,
+      "totalMinutes": 10,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": { "en": "Best with rice cooked the day before and chilled." },
+      "costEurPerServing": 0.9,
+      "batchFriendly": false,
+      "keepsDays": 1,
+      "tags": ["rice", "egg", "quick", "cheap", "vegetarian"],
+      "ingredients": [
+        { "item": "rice",         "qty": 90, "unit": "g",     "scaling": "linear" },
+        { "item": "eggs",         "qty": 2,  "unit": "unit",  "scaling": "linear" },
+        { "item": "peas-frozen",  "qty": 60, "unit": "g",     "scaling": "linear" },
+        { "item": "spring-onion", "qty": 15, "unit": "g",     "scaling": "fixed" },
+        { "item": "garlic",       "qty": 1,  "unit": "clove", "scaling": "sublinear" },
+        { "item": "soy-sauce",    "qty": 15, "unit": "ml",    "scaling": "fixed" },
+        { "item": "sesame-oil",   "qty": 10, "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Cook and cool the rice ahead if you can. Warm fresh rice steams instead of frying.",
+        "Scramble the eggs hard and fast in a very hot oiled pan, then lift them out.",
+        "Fry the garlic and peas for a minute, then add the rice and press it flat to catch some colour.",
+        "Return the egg, add soy, and finish off the heat with sesame oil and spring onion."
+      ] },
+      "leftoverNote": { "en": "This is the leftovers dish. Do not make leftovers of leftovers." }
+    },
+    {
+      "id": "soy-butter-noodles",
+      "name": { "en": "Soy-butter noodles with garlic and spring onion" },
+      "cuisine": "japanese",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 10,
+      "totalMinutes": 10,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.3,
+      "batchFriendly": false,
+      "keepsDays": 0,
+      "tags": ["noodles", "quick", "vegetarian", "cheap"],
+      "ingredients": [
+        { "item": "noodles-wheat", "qty": 120, "unit": "g",     "scaling": "linear" },
+        { "item": "butter",        "qty": 20,  "unit": "g",     "scaling": "linear" },
+        { "item": "garlic",        "qty": 2,   "unit": "clove", "scaling": "sublinear" },
+        { "item": "soy-sauce",     "qty": 20,  "unit": "ml",    "scaling": "fixed" },
+        { "item": "spring-onion",  "qty": 15,  "unit": "g",     "scaling": "fixed" },
+        { "item": "sesame-oil",    "qty": 5,   "unit": "ml",    "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Boil the noodles and keep a mug of the cooking water back.",
+        "Melt the butter with the sliced garlic over low heat until it smells sweet, not brown.",
+        "Add the drained noodles, the soy and a splash of noodle water, and toss until it clings.",
+        "Off the heat, add sesame oil and a fistful of spring onion."
+      ] },
+      "leftoverNote": { "en": "Ten minutes from nothing. There is no reason to keep it." }
+    },
+    {
+      "id": "cacio-e-pepe",
+      "name": { "en": "Cacio e pepe" },
+      "cuisine": "italian",
+      "heat": 0,
+      "heatAdjustable": false,
+      "activeMinutes": 12,
+      "totalMinutes": 12,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.2,
+      "batchFriendly": false,
+      "keepsDays": 0,
+      "tags": ["pasta", "vegetarian", "three-ingredient"],
+      "ingredients": [
+        { "item": "spaghetti",    "qty": 100, "unit": "g",   "scaling": "linear" },
+        { "item": "pecorino",     "qty": 40,  "unit": "g",   "scaling": "linear" },
+        { "item": "black-pepper", "qty": 1,   "unit": "tsp", "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Boil the pasta in less water than usual, so the water ends up starchy.",
+        "Toast the coarsely cracked pepper in a dry pan for a minute.",
+        "Mix the grated pecorino with a little warm pasta water into a paste off the heat.",
+        "Toss the drained pasta with the pepper and the paste, adding water until it turns creamy. Never over direct heat."
+      ] },
+      "leftoverNote": { "en": "The sauce splits on reheating. Cook exactly what you will eat." }
+    },
+    {
+      "id": "shakshuka",
+      "name": { "en": "Shakshuka" },
+      "cuisine": "levantine",
+      "heat": 1,
+      "heatAdjustable": true,
+      "activeMinutes": 15,
+      "totalMinutes": 20,
+      "prepAheadMinutes": 0,
+      "prepAheadNote": null,
+      "costEurPerServing": 1.5,
+      "batchFriendly": false,
+      "keepsDays": 1,
+      "tags": ["egg", "one-pan", "vegetarian"],
+      "ingredients": [
+        { "item": "tomato-crushed-can", "qty": 200,  "unit": "g",     "scaling": "linear" },
+        { "item": "eggs",               "qty": 2,    "unit": "unit",  "scaling": "linear" },
+        { "item": "red-pepper",         "qty": 75,   "unit": "g",     "scaling": "linear" },
+        { "item": "onion",              "qty": 60,   "unit": "g",     "scaling": "sublinear" },
+        { "item": "garlic",             "qty": 2,    "unit": "clove", "scaling": "sublinear" },
+        { "item": "cumin-ground",       "qty": 1,    "unit": "tsp",   "scaling": "fixed" },
+        { "item": "paprika",            "qty": 1,    "unit": "tsp",   "scaling": "fixed" },
+        { "item": "chilli-flakes",      "qty": 0.25, "unit": "tsp",   "scaling": "fixed" }
+      ],
+      "steps": { "en": [
+        "Soften the sliced onion and pepper in oil for 8 minutes until sweet.",
+        "Add the garlic, cumin and paprika, and the chilli if you want the heat in the dish.",
+        "Pour in the crushed tomato and reduce for 8 minutes until it holds a spoon-track.",
+        "Make wells, crack in the eggs, cover, and cook 5 minutes until the whites set. Chilli on the side if you left it out."
+      ] },
+      "leftoverNote": { "en": "The sauce keeps three days. Poach fresh eggs into it when you eat." }
+    }
+  ]
+}
